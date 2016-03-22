@@ -4,7 +4,7 @@ The Sharing control allows you to control who you share your documents and data 
 
 Suppose we are using it look at a folder.  In this case, the folder doesn't actually have its own access set, so the access to this folder is just determined by the defaults for a higher folder.
 
-<img src="images/sharing/pane-using-defaults.png" width="50%">
+<img src="images/sharing/pane-using-defaults.png" width="80%">
 
 * The panel is grey font because it cannot be edited at this stage.
 
