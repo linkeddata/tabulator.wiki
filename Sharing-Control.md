@@ -20,14 +20,33 @@ have their own sharing set up.
 
 When folders are set up by applications, this may all be taken care of by the applications when they create new tools and work objects.
 
-There is a button in fact to break that link, and control the access to the folder itself but give different default access to things within it.
+There is a button in fact to break that link, and control the access to the folder itself but give different default access to things within it.  
+
+When you press that button, the controls doubles up, the top half being for the folder itself and the bottom the default for its contents.  Initially they are set to the same sharing, but you can edit them separately.
 
 ![separate editing](images/sharing/sharing-separate.png)
 
+Now it is possible to edit each separately.  Here is the same control after the person Sarven has been moved from the "Posters" category to the  
+
+![separate edited](images/sharing/separet-after-edit.png)
+
+You can see there is now a button to "Set default for folder contents to just track the sharing for this folder".  This will take the control back to the linked state, throwing away the separate defaults which had been set.
+
+### Editing the sharing
+
+This can be done by 
+
+* dragging existing people groups, or  "Everyone" from one role to another
+
+* dragging in people, groups, etc from other sharing panels of other things 
+
+* TBD: various other pickers, typing in names, webizen.org queries, etc
 
 
 ***
 ### Design decisions
+
+From the developer point of view, here are some design choices which were made and rationale.
 
 * Instead of giving separate checkboxes for each person for different types of access (Read Write and Control) the control organizes people by the combinations, which are given names like "Owner" (RWC), "Viewer" (R).
 
@@ -38,6 +57,8 @@ There is a button in fact to break that link, and control the access to the fold
 * This means that any agent can only appear on one row. 
 
 * This means that people access can be changed by dragging them up or down the control.
+
+* A region for people in one role is drop target.  When you drop something on it, it  figures out whether the relationship is accessTo, accessClass, origin, originClass as a function of what class of thing was dropped on it.
 
 
 
