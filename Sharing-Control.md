@@ -13,7 +13,17 @@ If you want to set specific access to this folder, then you press the button "Se
 
 ![Colored sharing control](images/sharing/sharing-control-editing.png)
 
-Looking at this panel, it divides people by what access they have.  The bottom row, green, is of people who can read the thing, but they can't change it in any way.  The red row, in the middle, is of people who can read information and change it. The top row (purple) has people who have complete control -- they can control who else has what form of access.
+After pressing the button, the display changes to indicate that we are now specifically controlling sharing for this folder. Looking at this panel, it divides people by what access they have.  The bottom row, green, is of people who can read the thing, but they can't change it in any way.  The red row, in the middle, is of people who can read information and change it. The top row (purple) has people who have complete control -- they can control who else has what form of access.  (Roles like "Poster" and "Submitter" do not apply to all applications.)
+
+Now the sharing for the folder is being controlled, that level of sharing will affect access to the folder itself -- listing of the things in it for example, but also it will be the default sharing for new things in the folder which do not 
+have their own sharing set up.
+
+When folders are set up by applications, this may all be taken care of by the applications when they create new tools and work objects.
+
+There is a button in fact to break that link, and control the access to the folder itself but give different default access to things within it.
+
+![separate editing](images/sharing/sharing-separate.png)
+
 
 
 ***
