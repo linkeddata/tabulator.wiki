@@ -12,3 +12,20 @@ If you want o set specific access to this folder, then you press the button "Set
 
 Looking at this panel, it divides people by what access they have.  The bottom row, green, is of people who can read the thing, but they can't change it in any way.  The red row, in the middle, is of people who can read information and change it. The top row (purple) has people who have complete control -- they can control who else has what form of access.
 
+
+***
+### Design decisions
+
+* Instead of giving separate checkboxes for each person for different types of access (Read Write and Control) the control organizes people by the combinations, which are given names like "Owner" (RWC), "Viewer" (R).
+
+* Some of the combinations are emphasized, in that they are less useful or intuitive, and not offered unless an access control list is found which has that combination.
+
+* When an ACL is not editable, then only the combinations used are shown, like in the first figure above.
+ 
+* This means that any agent can only appear on one row. 
+
+* This means that people access can be changed by dragging them up or down the control.
+
+
+
+
