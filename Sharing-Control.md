@@ -11,7 +11,7 @@ Suppose we are using it look at a folder.  In this case, the folder doesn't actu
 If you want to set specific access to this folder, then you press the button "Set specific sharing for this folder".  Then the control becomes colored and allows you to change the access.
 
 
-<img src="images/sharing/pane-using-defaults.png"  width="80%">
+<img src="images/sharing/sharing-control-editing.png"  width="80%">
 
 After pressing the button, the display changes to indicate that we are now specifically controlling sharing for this folder. Looking at this panel, it divides people by what access they have.  The bottom row, green, is of people who can read the thing, but they can't change it in any way.  The red row, in the middle, is of people who can read information and change it. The top row (purple) has people who have complete control -- they can control who else has what form of access.  (Roles like "Poster" and "Submitter" do not apply to all applications.)
 
