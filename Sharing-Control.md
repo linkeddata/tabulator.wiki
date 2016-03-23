@@ -11,7 +11,7 @@ Suppose we are using it look at a folder.  In this case, the folder doesn't actu
 If you want to set specific access to this folder, then you press the button "Set specific sharing for this folder".  Then the control becomes colored and allows you to change the access.
 
 
-<img src="images/sharing/pane-using-defaults.png" align="right" width="80%">
+<img src="images/sharing/pane-using-defaults.png"  width="80%">
 
 After pressing the button, the display changes to indicate that we are now specifically controlling sharing for this folder. Looking at this panel, it divides people by what access they have.  The bottom row, green, is of people who can read the thing, but they can't change it in any way.  The red row, in the middle, is of people who can read information and change it. The top row (purple) has people who have complete control -- they can control who else has what form of access.  (Roles like "Poster" and "Submitter" do not apply to all applications.)
 
@@ -25,11 +25,11 @@ There is a button in fact to break that link, and control the access to the fold
 When you press that button, the controls doubles up, the top half being for the folder itself and the bottom the default for its contents.  Initially they are set to the same sharing, but you can edit them separately.
 
 
-<img src="images/sharing/sharing-separate.png" align="right" width="80%">
+<img src="images/sharing/sharing-separate.png" width="80%">
 
 Now it is possible to edit each separately.  Here is the same control after the person Sarven has been moved from the "Posters" category to the  "editors" category, and public access has been changed to "Submitters".
 
-<img src="images/sharing/separet-after-edit.png" align="right" width="80%">
+<img src="images/sharing/separet-after-edit.png"  width="80%">
 
 You can see there is now a button to "Set default for folder contents to just track the sharing for this folder".  This will take the control back to the linked state, throwing away the separate defaults which had been set.
 
