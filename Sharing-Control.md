@@ -49,9 +49,9 @@ This can be done by
 
 From the developer point of view, here are some design choices which were made and rationale.
 
-* Instead of giving separate checkboxes for each person for different types of access (Read Write and Control) the control organizes people by the combinations, which are given names like "Owner" (RWC), "Viewer" (R).
+* Instead of giving separate checkboxes for each person for different types of access (Read Write and Control) the control organizes people by the combinations, which are given names like "Owner" (RWC), "Viewer" (R).  For example, the Append bit is implied by the Write bit, so combinations which have both are suppressed. 
 
-* Some of the combinations are emphasized, in that they are less useful or intuitive, and not offered unless an access control list is found which has that combination.
+* Some of the combinations are de-emphasized, in that they are less useful or intuitive, and not offered unless an access control list is found which already has that combination.
 
 * When an ACL is not editable, then only the combinations used are shown, like in the first figure above.
  
